@@ -1,8 +1,8 @@
 class Storescreens < Formula
   desc "Set up simulators, run XCUITests, and collect raw screenshots"
   homepage "https://github.com/ciscoriordan/storescreens-cli"
-  url "https://github.com/ciscoriordan/storescreens-cli/releases/download/v4.2.1/storescreens-v4.2.1-macos.tar.gz"
-  sha256 "f4e1031e0e4a666c7f8984c5a91cd469e5729ebdd2f61dcf00fc2a8c38cce240"
+  url "https://github.com/ciscoriordan/storescreens-cli/releases/download/v4.3.0/storescreens-v4.3.0-macos.tar.gz"
+  sha256 "cf6ae12c71dff54663d09569710c0f39c50978039ae1672f0755b3feb34dd59d"
   license "MIT"
 
   depends_on arch: :arm64
@@ -15,7 +15,7 @@ class Storescreens < Formula
   end
 
   test do
-    assert_match "4.2.1", shell_output("#{bin}/storescreens --version")
+    assert_match "4.3.0", shell_output("#{bin}/storescreens --version")
     assert_match "XCTAttachment", shell_output("#{bin}/storescreens setup --print-template")
     assert_match "laurels:", shell_output("#{bin}/storescreens laurels --print-template")
   end
